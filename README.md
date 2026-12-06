@@ -1,6 +1,6 @@
 # Sentinel Automation Playbook
 
-**Classification:** [Simulated lab / Supervised operational task / Authorized production work]  
+**Classification:** [Simulated lab]  
 **Organization:** [Halisans Technologies / Independent]  
 **Date:** [YYYY-MM-DD]  
 **My role:** [Specific contribution]  
@@ -12,9 +12,9 @@ Document incident-created triggers, ownership routing, testing and safeguards.
 [Explain why this mattered to the business or security team.]
 
 ## 2. Scope, environment and authorization
-- **Systems/data:** [Non-sensitive summary]
-- **Tools:** [Only tools actually used]
-- **Authorization:** [Approved lab or operational scope; no secrets]
+- **Systems/data:** Microsoft
+- **Tools:** Zoho/Jira/Entra-ID
+- **Authorization:** Approved 
 
 ## 3. Methodology
 1. [Preparation and baseline]
@@ -22,9 +22,9 @@ Document incident-created triggers, ownership routing, testing and safeguards.
 3. [Validation and review]
 
 ## 4. Evidence
-| Evidence ID | Sanitized artifact | What it proves |
-|---|---|---|
-| E-01 | [Relative link to approved image/query/report] | [Claim supported] |
+| Evidence ID |Link |
+|---|---|
+| E-01 | [Link]()|
 
 ## 5. Findings and analysis
 [What did you observe? Distinguish observed facts from hypotheses.]
